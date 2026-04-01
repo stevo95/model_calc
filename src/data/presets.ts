@@ -32,6 +32,21 @@ export const HARDWARE_PRESETS: HardwarePreset[] = [
     },
   },
   {
+    id: "rtx-5090-32gb",
+    name: "RTX 5090 32GB",
+    config: {
+      gpuCount: 1,
+      vramPerGpuGB: 32,
+      usableVramPercent: 92,
+      ramGB: 64,
+      gpuModel: "NVIDIA RTX 5090 32GB",
+      memoryBandwidthGBs: 1792,
+      runtime: "llama.cpp",
+      kvPrecision: "fp16",
+      offloadMode: "none",
+    },
+  },
+  {
     id: "rtx-4090-24gb",
     name: "RTX 4090 24GB",
     config: {
